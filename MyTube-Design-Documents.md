@@ -1,2 +1,0 @@
-* MVP List
-* Schema
