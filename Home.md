@@ -1,3 +1,4 @@
 Welcome to the MyTube wiki!
 
 # MyTube Design Documents
+* [MVP List](https://github.com/frmendez21/MyTube/wiki/MVP-List)
