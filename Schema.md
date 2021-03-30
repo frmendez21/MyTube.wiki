@@ -37,7 +37,7 @@
 * index on video_id 
 * video_id references videos 
 * commenter_id references users
-##Likes 
+## Likes 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
