@@ -16,6 +16,6 @@ MyTube, is a Youtube clone that allows users to share and view videos, a user wi
 * Logged in users can edit/delete their own comments
 ### 6) Search (04/15/2021, 1 day)
 * Users can search for videos 
-### 7) Production README (04/16/2021, .5 day)
+### 7) Production README (04/16/2021, 0.5 day)
 
 
