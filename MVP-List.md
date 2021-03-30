@@ -8,12 +8,12 @@ MyTube, is a Youtube clone that allows users to share and view videos, a user wi
 * Logged in users can upload their own videos
 * Logged in users can playback other's videos 
 * Logged in users can edit videos they have uploaded (title, description)
-### 4) Video Likes/Dislikes (04/12/2021, 1 day)
-* Logged in users can like/dislike videos
-* Users can see how many likes/dislikes a video has
-### 5) Comments (04/13/2021, 2 days)
+### 4)Comments (04/13/2021, 2 days)
 * Logged in users can leave comments on videos
 * Logged in users can edit/delete their own comments
+### 5) Video Likes/Dislikes (04/12/2021, 1 day)
+* Logged in users can like/dislike videos
+* Users can see how many likes/dislikes a video has
 ### 6) Search (04/15/2021, 1 day)
 * Users can search for videos 
 ### 7) Production README (04/16/2021, 0.5 day)
