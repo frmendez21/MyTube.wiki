@@ -41,6 +41,7 @@
 | **column name** | **data type** | **details**                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary key          |
+| `is_like?`    | boolean   | not null                       |
 | `liker_id`    | integer   | not null, indexed, foreign key |
 | `video_id`    | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
@@ -49,15 +50,4 @@
 * index on video_id 
 * liker_id references users 
 * video_id references videos
-## `Dislikes` 
-| **column name** | **data type** | **details**              |
-|---------------|-----------|--------------------------------|
-| `id`          | integer   | not null, primary key          |
-| `disliker_id` | integer   | not null, indexed, foreign key |
-| `video_id`    | integer   | not null, indexed, foreign key |
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
-* index on disliker_id 
-* index on video_id 
-* disliker_id references users 
-* video_id references videos
+
