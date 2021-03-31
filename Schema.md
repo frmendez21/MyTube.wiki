@@ -48,6 +48,6 @@
 | `updated_at`  | datetime  | not null                       |
 * index on `liker_id` 
 * index on `video_id` 
-* liker_id `references users` 
-* video_id `references videos`
+* `liker_id` references `users` 
+* `video_id` references `videos`
 
