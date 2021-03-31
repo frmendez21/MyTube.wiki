@@ -44,7 +44,8 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    videoForm: ["description cannot be blank", "title cannot be blank"],
+    commentForm: ["body cannot be blank"]
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 2 }
 }
