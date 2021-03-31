@@ -24,18 +24,18 @@
     users: {
       1: {
         id: 1,
-        email: "cat_lover@yahoo.com"
-        username: "loves_cats",      
+        email: "cat_lover@yahoo.com",
+        username: "loves_cats"
       },
        2: {
         id: 2,
-        email: "dog_lover@gmail.com"
-        username: "dogs_rule_everything_around_me",      
+        email: "dog_lover@gmail.com",
+        username: "dogs_rule_everything_around_me"      
       },
        3: {
         id: 3,
-        email: "pet_lover@aol.com"
-        username: "lover_of_pets",      
+        email: "pet_lover@aol.com",
+        username: "lover_of_pets"      
       }
     },
   },
