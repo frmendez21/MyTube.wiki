@@ -38,6 +38,26 @@
         username: "lover_of_pets"      
       }
     },
+    comments: {
+      1: {
+        id: 1,
+        body: "the cat at 1:03 is the cutest, omg!",
+        commenter_id: 3,
+        video_id: 1;
+      },
+       2: {
+        id: 2,
+        body: "these puppers are definitely good doges",
+        commenter_id: 3,
+        video_id: 2;
+      },
+       3: {
+        id: 3,
+        body: "I didn't know a bear could be a pet, cool!",
+        commenter_id: 2,
+        video_id: 3;
+      },
+    },
   },
   ui: {
     loading: true/false
