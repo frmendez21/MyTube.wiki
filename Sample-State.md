@@ -1,32 +1,41 @@
 ``` javascript 
 {
   entities: {
-    chirps: {
+    videos: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        title: "funny cat compilation",
+        uploader_id: 1,
+        description: "Here's some funny cats to get you through the day"
       },
       2: {
-        id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+       id: 2,
+        title: "cute dog compilation",
+        uploader_id: 2,
+        description: "Some cute dogs to brighten up your week"
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        title: "1 hour mega-pet compilation",
+        uploader_id: 3,
+        description: "Awesome pets!"
       }
     },
     users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",      
+      1: {
+        id: 1,
+        email: "cat_lovee@yahoo.com"
+        username: "loves_cats",      
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+       2: {
+        id: 2,
+        email: "dog_lover@gmail.com"
+        username: "dogs_rule_everything_around_me",      
+      },
+       3: {
+        id: 3,
+        email: "pet_lover@aol.com"
+        username: "lover_of_pets",      
       }
     },
   },
