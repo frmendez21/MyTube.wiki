@@ -24,7 +24,7 @@
     users: {
       1: {
         id: 1,
-        email: "cat_lovee@yahoo.com"
+        email: "cat_lover@yahoo.com"
         username: "loves_cats",      
       },
        2: {
