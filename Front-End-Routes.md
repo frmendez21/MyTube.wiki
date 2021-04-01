@@ -6,6 +6,14 @@
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/videos/:video_id`
+* `/users/:userId`
+  * `ProfileComponent`
+    * `SubscriptionList` 
+* `/videos/:videoId`
   * `VideoShow`
+* `/videos/new`
+  * `VideoForm`
+* `/videos/edit`
+  * `VideoForm`
+
   
