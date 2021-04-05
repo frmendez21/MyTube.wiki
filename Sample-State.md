@@ -6,19 +6,22 @@
         id: 1,
         title: "funny cat compilation",
         uploader_id: 1,
-        description: "Here's some funny cats to get you through the day"
+        description: "Here's some funny cats to get you through the day", 
+        comment_ids: [1]
       },
       2: {
        id: 2,
         title: "cute dog compilation",
         uploader_id: 2,
-        description: "Some cute dogs to brighten up your week"
+        description: "Some cute dogs to brighten up your week", 
+        comment_ids: [2]
       },
       3: {
         id: 3,
         title: "1 hour mega-pet compilation",
         uploader_id: 3,
-        description: "Awesome pets!"
+        description: "Awesome pets!", 
+        comment_ids: [3]
       }
     },
     users: {
